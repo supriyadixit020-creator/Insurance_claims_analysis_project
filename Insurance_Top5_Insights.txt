@@ -1,0 +1,84 @@
+INSURANCE CLAIMS ANALYSIS - TOP 5 BUSINESS INSIGHTS & RECOMMENDATIONS
+(Based on insurance_cleaned.csv, n=10,000)
+
+================================================================
+INSIGHT 1: Travel Insurance is the Most Popular & Highest Revenue Category
+================================================================
+Observation:
+Travel Insurance accounts for 4,145 policies (41.5% of total portfolio)
+and generates Rs 24.76 lakh in premium revenue - far higher than any
+other category.
+
+Recommendation:
+Continue investing in Travel Insurance marketing, but reduce single-
+product dependency risk by running targeted cross-sell campaigns for
+underperforming categories like Home and Life Insurance.
+
+
+================================================================
+INSIGHT 2: Claim Rejection Rate is Higher than Settlement Rate
+================================================================
+Observation:
+4,354 claims were rejected vs only 3,386 settled (43.5% vs 33.9%).
+This is a consistent pattern - rejected claims always have a null
+ClaimDate and 0 ClaimAmount, meaning the claim was never actually
+processed (verified using the ClaimFiled flag column).
+
+Recommendation:
+Investigate why rejection is this high - documentation issues, strict
+eligibility criteria, or customers filing claims that don't meet policy
+terms. A "pre-claim eligibility checker" in the customer-facing app
+could reduce the rejection rate.
+
+
+================================================================
+INSIGHT 3: Senior Customers Generate the Highest Claim Amount
+================================================================
+Observation:
+The Senior age group (60+) generates Rs 63.88 lakh in claim amount -
+significantly higher than Adult (Rs 37.69 lakh), Middle Age (Rs 37.05
+lakh), and Young Adult (Rs 27.84 lakh).
+
+Recommendation:
+Design risk-adjusted pricing or specialized senior-care insurance
+products. Preventive health programs could also reduce long-term
+claim costs for this segment.
+
+
+================================================================
+INSIGHT 4: Auto Insurance Has the Best Claim Settlement Rate (35.38%)
+================================================================
+Observation:
+Among all policy types, Auto Insurance has the highest claim
+settlement rate (35.38%), while Life Insurance has the lowest
+(30.93%) - this insight was uncovered using an advanced SQL CTE query.
+
+Recommendation:
+Study Auto Insurance's claim-processing workflow and try to replicate
+its efficiency in Life Insurance claims to improve the overall
+settlement rate.
+
+
+================================================================
+INSIGHT 5: Home Insurance is the Smallest Business Segment
+================================================================
+Observation:
+Home Insurance has the lowest policy count (1,013) and lowest premium
+revenue (Rs 6.04 lakh) of all categories - the weakest segment in the
+portfolio.
+
+Recommendation:
+Launch awareness campaigns and introductory discounts for Home
+Insurance, especially targeting existing Auto/Life policyholders
+(cross-sell opportunity), to diversify the portfolio and reduce
+dependency on a single category.
+
+
+================================================================
+OVERALL CONCLUSION
+================================================================
+Travel Insurance drives the bulk of policy volume and premium revenue,
+but high claim rejection rates and concentration in one category point
+to clear opportunities: streamline claims processing (especially for
+Life Insurance), focus retention efforts on Senior customers, and grow
+underrepresented segments like Home Insurance.
